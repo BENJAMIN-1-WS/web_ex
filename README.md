@@ -27,8 +27,10 @@ Use Node.js and npm in the directory containing [package.json](package.json).
 
 ```sh
 npm install
-npm start
+npx --no-install webpack serve
 ```
+
+The original `npm start` command calls a missing lint script and expects a separate server folder. The command above starts the included front end directly.
 
 Visit [the local app](http://localhost:9000/). The development server and route fallback are configured in [webpack.config.js](webpack.config.js).
 
