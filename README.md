@@ -38,4 +38,4 @@ Visit [the local app](http://localhost:9000/). The development server and route 
 
 Start with an empty cart and add **one Computer HP** at $15 and **two Razer Mamba Elite** units at $3 each. The expected total is **$21.00**. Remove the mouse line and check that the total returns to **$15.00**.
 
-The separate [React Online Shop](https://github.com/BENJAMIN-1-WS/react_online_shop) repository contains a later variation of the catalog.
+The separate [React Online Shop](https://github.com/BENJAMIN-1-WS/react-storefront) repository contains a later variation of the catalog.
